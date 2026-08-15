@@ -1,6 +1,8 @@
+
+
 # AKIOR Control Center
 
-> **Current Version:** AKIOR V6.1.0 (Notification Drawer & History UI + Complete Notification System + Google Calendar + Gmail + Spotify + Azure TTS + ElevenLabs TTS + Local LLM + Web Search + Weather + HUD + Theming)
+> **Current Version:** AKIOR V6.2.0 (Notification Drawer & History UI + Complete Notification System + Google Calendar + Gmail + Spotify + Azure TTS + ElevenLabs TTS + Local LLM + Web Search + Weather + HUD + Theming)
 
 ![AKIOR Voice Assistant](Screenshots/AKIOR.png)
 
@@ -498,4 +500,4 @@ MIT
 
 ## Credits
 
-Built with ❤️ 
+Built with ❤️
